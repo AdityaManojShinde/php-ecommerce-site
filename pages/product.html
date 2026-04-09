@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product - Shoefy</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .product-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+            padding: 2.5rem 0;
+        }
+
+        .product-image img {
+            width: 100%;
+            border-radius: var(--border-radius);
+            object-fit: cover;
+        }
+
+        .product-info .brand {
+            font-size: 0.9rem;
+            color: var(--color-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .product-info h1 {
+            font-size: 1.75rem;
+            margin: 0.25rem 0 0.5rem;
+        }
+
+        .product-info .price {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+        }
+
+        .product-info .price .original {
+            text-decoration: line-through;
+            color: var(--color-muted);
+            font-weight: 400;
+            margin-right: 0.5rem;
+        }
+
+        .product-info .description {
+            color: #555;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .product-info .stock {
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .stock.in-stock {
+            color: var(--color-success);
+        }
+
+        .stock.low-stock {
+            color: #e67e22;
+        }
+
+        .stock.out-of-stock {
+            color: var(--color-danger);
+        }
+
+        /* Size Picker */
+        .size-picker {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .size-picker label {
+            font-weight: 400;
+        }
+
+        .size-btn {
+            padding: 0.4rem 0.9rem;
+            border: 1px solid #ccc;
+            border-radius: var(--border-radius);
+            background: #fff;
+            color: var(--color-text);
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .size-btn:hover {
+            border-color: var(--color-primary);
+        }
+
+        .size-btn.selected {
+            background: var(--color-primary);
+            color: #fff;
+            border-color: var(--color-primary);
+        }
+
+        /* Quantity */
+        .qty-row {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .qty-row button {
+            width: 36px;
+            height: 36px;
+            padding: 0;
+            font-size: 1.2rem;
+            line-height: 1;
+        }
+
+        .qty-row span {
+            font-size: 1.1rem;
+            min-width: 2rem;
+            text-align: center;
+        }
+
+        .btn-add-cart {
+            padding: 0.75rem 2rem;
+            font-size: 1rem;
+        }
+
+        .category-link {
+            display: inline-block;
+            margin-bottom: 0.5rem;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 768px) {
+            .product-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container" id="product-container">
+        <div style="text-align:center;padding:3rem;color:var(--color-muted)">Loading...</div>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/product.js"></script>
+</body>
+
+</html>

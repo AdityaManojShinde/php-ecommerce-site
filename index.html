@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoefy - Step Into Style</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+            color: #fff;
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero .btn-hero {
+            background: #fff;
+            color: var(--color-primary);
+            font-weight: 600;
+            padding: 0.75rem 2rem;
+            border-radius: var(--border-radius);
+            font-size: 1rem;
+        }
+
+        .hero .btn-hero:hover {
+            background: #f0f0f0;
+        }
+
+        /* Section Titles */
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Category Cards */
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+        .category-card {
+            background: #f7f8fa;
+            border: 1px solid #eaeaea;
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+            text-align: center;
+            text-decoration: none;
+            color: var(--color-text);
+            transition: box-shadow 0.2s, transform 0.2s;
+        }
+
+        .category-card:hover {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transform: translateY(-2px);
+            text-decoration: none;
+        }
+
+        .category-card h3 {
+            margin-bottom: 0.25rem;
+        }
+
+        .category-card span {
+            font-size: 0.85rem;
+            color: var(--color-muted);
+        }
+
+        /* Sections spacing */
+        .home-section {
+            padding: 2.5rem 0;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <h1>Step Into Style</h1>
+            <p>Discover the latest shoes for every occasion &mdash; sneakers, running, formal & casual.</p>
+            <a href="pages/shop.html" class="btn-hero" style="display:inline-block">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="home-section">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="categories-grid" id="categories-grid"></div>
+        </div>
+    </section>
+
+    <!-- Trending Products -->
+    <section class="home-section" style="background:#fafafa">
+        <div class="container">
+            <h2 class="section-title">Trending Now</h2>
+            <div class="grid grid-3" id="trending-grid"></div>
+        </div>
+    </section>
+
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/home.js"></script>
+</body>
+
+</html>

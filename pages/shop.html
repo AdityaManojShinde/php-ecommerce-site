@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Shoefy</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .shop-layout {
+            display: grid;
+            grid-template-columns: 240px 1fr;
+            gap: 2rem;
+            padding: 2rem 0;
+        }
+
+        /* Sidebar Filters */
+        .sidebar h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .sidebar .filter-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .sidebar .filter-group label {
+            font-weight: 400;
+            display: block;
+            margin-bottom: 0.25rem;
+            cursor: pointer;
+        }
+
+        .sidebar input[type="radio"] {
+            width: auto;
+            margin-right: 0.4rem;
+        }
+
+        /* Search & Sort Bar */
+        .shop-bar {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+        }
+
+        .shop-bar input[type="text"] {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .shop-bar select {
+            max-width: 200px;
+        }
+
+        /* Pagination */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 2rem;
+        }
+
+        .pagination button {
+            padding: 0.4rem 0.8rem;
+            font-size: 0.9rem;
+        }
+
+        .pagination button.active {
+            background: var(--color-primary);
+            color: #fff;
+        }
+
+        .pagination button:disabled {
+            opacity: 0.5;
+            cursor: default;
+        }
+
+        @media (max-width: 768px) {
+            .shop-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+        <div class="shop-layout">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="filter-group">
+                    <h3>Category</h3>
+                    <div id="category-filters"></div>
+                </div>
+                <div class="filter-group">
+                    <h3>Price Range</h3>
+                    <label><input type="radio" name="price" value="" checked> All</label>
+                    <label><input type="radio" name="price" value="0-50"> Under $50</label>
+                    <label><input type="radio" name="price" value="50-100"> $50 - $100</label>
+                    <label><input type="radio" name="price" value="100-150"> $100 - $150</label>
+                    <label><input type="radio" name="price" value="150-999"> $150+</label>
+                </div>
+            </aside>
+
+            <!-- Products Area -->
+            <section>
+                <div class="shop-bar">
+                    <input type="text" id="search-input" placeholder="Search shoes...">
+                    <select id="sort-select">
+                        <option value="newest">Newest</option>
+                        <option value="price_asc">Price: Low to High</option>
+                        <option value="price_desc">Price: High to Low</option>
+                        <option value="name_asc">Name: A-Z</option>
+                    </select>
+                </div>
+                <div class="grid grid-3" id="products-grid"></div>
+                <div class="pagination" id="pagination"></div>
+            </section>
+        </div>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/shop.js"></script>
+</body>
+
+</html>

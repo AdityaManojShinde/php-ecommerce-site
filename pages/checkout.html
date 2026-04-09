@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Shoefy</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .checkout-page {
+            padding: 2rem 0;
+        }
+
+        .checkout-page h1 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .checkout-layout {
+            display: grid;
+            grid-template-columns: 1fr 360px;
+            gap: 2.5rem;
+            align-items: start;
+        }
+
+        /* Shipping Form */
+        .checkout-form {
+            max-width: 100%;
+        }
+
+        .checkout-form h2 {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Payment Method */
+        .payment-options {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+        }
+
+        .payment-options label {
+            font-weight: 400;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            cursor: pointer;
+            padding: 0.5rem 1rem;
+            border: 1px solid #ccc;
+            border-radius: var(--border-radius);
+            transition: border-color 0.2s;
+        }
+
+        .payment-options input:checked + span {
+            color: var(--color-primary);
+        }
+
+        .payment-options label:has(input:checked) {
+            border-color: var(--color-primary);
+        }
+
+        .payment-options input[type="radio"] {
+            width: auto;
+        }
+
+        /* Order Summary sidebar */
+        .order-summary {
+            border: 1px solid #eaeaea;
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+        }
+
+        .order-summary h2 {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .order-summary .item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .order-summary .item .name {
+            flex: 1;
+        }
+
+        .order-summary .divider {
+            border-top: 1px solid #eaeaea;
+            margin: 0.75rem 0;
+        }
+
+        .order-summary .total {
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.15rem;
+            font-weight: 700;
+        }
+
+        .btn-place-order {
+            width: 100%;
+            margin-top: 1.25rem;
+            padding: 0.75rem;
+            font-size: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .checkout-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container checkout-page">
+        <h1>Checkout</h1>
+        <div class="checkout-layout" id="checkout-content">
+            <div style="text-align:center;padding:3rem;color:var(--color-muted);grid-column:1/-1">Loading...</div>
+        </div>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/checkout.js"></script>
+</body>
+
+</html>

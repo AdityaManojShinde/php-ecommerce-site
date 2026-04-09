@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Shoefy</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .about-page {
+            padding: 2.5rem 0;
+        }
+
+        .about-hero {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .about-hero h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .about-hero p {
+            color: var(--color-muted);
+            font-size: 1.05rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .about-card {
+            border: 1px solid #eaeaea;
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .about-card .icon {
+            font-size: 2rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .about-card h3 {
+            margin-bottom: 0.5rem;
+        }
+
+        .about-card p {
+            color: #555;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .about-story {
+            max-width: 720px;
+            margin: 0 auto 3rem;
+        }
+
+        .about-story h2 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+        }
+
+        .about-story p {
+            color: #444;
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1.5rem;
+            text-align: center;
+            padding: 2rem 0;
+            border-top: 1px solid #eaeaea;
+            border-bottom: 1px solid #eaeaea;
+            margin-bottom: 2rem;
+        }
+
+        .about-stats .stat-number {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--color-primary);
+        }
+
+        .about-stats .stat-label {
+            font-size: 0.9rem;
+            color: var(--color-muted);
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container about-page">
+        <!-- Hero -->
+        <div class="about-hero">
+            <h1>About Shoefy</h1>
+            <p>We believe the right pair of shoes can change your day, your confidence, and your journey.</p>
+        </div>
+
+        <!-- Values -->
+        <div class="about-grid">
+            <div class="about-card">
+                <div class="icon">&#9733;</div>
+                <h3>Quality First</h3>
+                <p>Every shoe in our collection is hand-picked for quality materials, comfort, and durability that lasts.</p>
+            </div>
+            <div class="about-card">
+                <div class="icon">&#128666;</div>
+                <h3>Fast Delivery</h3>
+                <p>We ship across the country with reliable carriers so your new pair reaches you quickly and safely.</p>
+            </div>
+            <div class="about-card">
+                <div class="icon">&#128176;</div>
+                <h3>Best Prices</h3>
+                <p>We work directly with brands to offer competitive prices and regular deals you won't find elsewhere.</p>
+            </div>
+        </div>
+
+        <!-- Our Story -->
+        <div class="about-story">
+            <h2>Our Story</h2>
+            <p>Shoefy started with a simple idea: make it easier for people to find great shoes online without the overwhelming noise of giant marketplaces. We curate a focused collection across four categories &mdash; Sneakers, Running, Formal, and Casual &mdash; so every product on our store is one we'd recommend to a friend.</p>
+            <p>Founded by shoe enthusiasts, our small team personally tests and reviews every brand we carry. We partner with trusted names like FlyFoot, Velocity, Elegance, UrbanKick, and RelaxFit to bring you the best selection at fair prices.</p>
+            <p>Whether you need a pair for the gym, the office, or a weekend stroll, Shoefy has you covered.</p>
+        </div>
+
+        <!-- Stats -->
+        <div class="about-stats">
+            <div>
+                <div class="stat-number">10+</div>
+                <div class="stat-label">Curated Styles</div>
+            </div>
+            <div>
+                <div class="stat-number">5</div>
+                <div class="stat-label">Trusted Brands</div>
+            </div>
+            <div>
+                <div class="stat-number">4</div>
+                <div class="stat-label">Categories</div>
+            </div>
+            <div>
+                <div class="stat-number">1000+</div>
+                <div class="stat-label">Happy Customers</div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+
+</html>

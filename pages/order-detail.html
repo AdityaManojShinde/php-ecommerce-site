@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Detail - Shoefy</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .order-detail-page {
+            padding: 2rem 0;
+        }
+
+        .order-detail-page h1 {
+            font-size: 1.5rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+
+        .order-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: capitalize;
+        }
+
+        .status-badge.pending { background: #fff3cd; color: #856404; }
+        .status-badge.confirmed { background: #d1ecf1; color: #0c5460; }
+        .status-badge.shipped { background: #d4edda; color: #155724; }
+        .status-badge.delivered { background: #c3e6cb; color: #155724; }
+        .status-badge.cancelled { background: #f8d7da; color: #721c24; }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .info-box {
+            border: 1px solid #eaeaea;
+            border-radius: var(--border-radius);
+            padding: 1.25rem;
+        }
+
+        .info-box h3 {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            color: var(--color-muted);
+            margin-bottom: 0.75rem;
+        }
+
+        .info-box p {
+            margin-bottom: 0.25rem;
+        }
+
+        /* Items table */
+        .items-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .items-table th {
+            text-align: left;
+            padding: 0.75rem;
+            border-bottom: 2px solid #eaeaea;
+            font-size: 0.85rem;
+            color: var(--color-muted);
+            text-transform: uppercase;
+        }
+
+        .items-table td {
+            padding: 0.75rem;
+            border-bottom: 1px solid #f0f0f0;
+            vertical-align: middle;
+        }
+
+        .items-table .item-info {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .items-table .item-info img {
+            width: 48px;
+            height: 48px;
+            object-fit: cover;
+            border-radius: var(--border-radius);
+        }
+
+        .total-row td {
+            font-weight: 700;
+            font-size: 1.1rem;
+            border-bottom: none;
+        }
+
+        @media (max-width: 768px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container order-detail-page" id="order-detail-content">
+        <div style="text-align:center;padding:3rem;color:var(--color-muted)">Loading...</div>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/order-detail.js"></script>
+</body>
+
+</html>

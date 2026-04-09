@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders - Shoefy</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .orders-page {
+            padding: 2rem 0;
+        }
+
+        .orders-page h1 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .status-filter {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+        }
+
+        .status-filter button {
+            padding: 0.35rem 0.9rem;
+            font-size: 0.85rem;
+            border-radius: 20px;
+            background: #f0f0f0;
+            color: var(--color-text);
+        }
+
+        .status-filter button.active {
+            background: var(--color-primary);
+            color: #fff;
+        }
+
+        .status-filter button:hover {
+            background: var(--color-primary);
+            color: #fff;
+        }
+
+        .order-card {
+            border: 1px solid #eaeaea;
+            border-radius: var(--border-radius);
+            padding: 1.25rem;
+            margin-bottom: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            transition: box-shadow 0.2s;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .order-card:hover {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            text-decoration: none;
+        }
+
+        .order-card .order-id {
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        .order-card .order-meta {
+            font-size: 0.85rem;
+            color: var(--color-muted);
+        }
+
+        .order-card .order-total {
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: var(--color-primary);
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 0.2rem 0.6rem;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: capitalize;
+        }
+
+        .status-badge.pending { background: #fff3cd; color: #856404; }
+        .status-badge.confirmed { background: #d1ecf1; color: #0c5460; }
+        .status-badge.shipped { background: #d4edda; color: #155724; }
+        .status-badge.delivered { background: #c3e6cb; color: #155724; }
+        .status-badge.cancelled { background: #f8d7da; color: #721c24; }
+
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .pagination button {
+            padding: 0.4rem 0.8rem;
+            font-size: 0.9rem;
+        }
+
+        .pagination button.active {
+            background: var(--color-primary);
+            color: #fff;
+        }
+
+        .pagination button:disabled {
+            opacity: 0.5;
+            cursor: default;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container orders-page">
+        <h1>My Orders</h1>
+        <div class="status-filter" id="status-filter">
+            <button class="active" data-status="">All</button>
+            <button data-status="pending">Pending</button>
+            <button data-status="confirmed">Confirmed</button>
+            <button data-status="shipped">Shipped</button>
+            <button data-status="delivered">Delivered</button>
+            <button data-status="cancelled">Cancelled</button>
+        </div>
+        <div id="orders-list"></div>
+        <div class="pagination" id="pagination"></div>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/orders.js"></script>
+</body>
+
+</html>
